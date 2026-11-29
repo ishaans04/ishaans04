@@ -15,7 +15,7 @@ Both workflows declare their own write permissions, so the repository default ca
 | Script | Builds |
 | --- | --- |
 | `scripts/build_3d.py` | Extruded hero tagline, isometric Square One fort, rotating model globe in the Play panel |
-| `scripts/build_buttons.py` | Keycap buttons in `assets/buttons/` (nav, demos, contact) |
+| `scripts/build_buttons.py` | Keycap buttons in `assets/buttons/` (nav, portfolio, demos, contact) |
 | `scripts/render_activity.py` | Activity panel, skyline and dividers from `assets/activity.json` |
 | `scripts/build_stack.py` | Stack hive (`assets/stack-hive-*.svg`), the marquee's expand hint and the README block between the STACK markers |
 | `scripts/build_record.py` | About panel, Internship and Education panels, and the README block between the RECORD markers |

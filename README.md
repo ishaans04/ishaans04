@@ -2,6 +2,8 @@
 
 <p align="center"><a href="#user-content-about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/about-night.svg"><img src="assets/buttons/about-day.svg" width="16%" alt="About"></picture></a><a href="#user-content-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/stack-night.svg"><img src="assets/buttons/stack-day.svg" width="16%" alt="Stack"></picture></a><a href="#user-content-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/work-night.svg"><img src="assets/buttons/work-day.svg" width="16%" alt="Work"></picture></a><a href="#user-content-activity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/activity-night.svg"><img src="assets/buttons/activity-day.svg" width="16%" alt="Activity"></picture></a><a href="#user-content-play"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-night.svg"><img src="assets/buttons/play-day.svg" width="16%" alt="Play"></picture></a><a href="#user-content-contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/contact-night.svg"><img src="assets/buttons/contact-day.svg" width="16%" alt="Contact"></picture></a></p>
 
+<p align="center"><a href="https://ishaansharma.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/portfolio-night.svg"><img src="assets/buttons/portfolio-day.svg" width="60%" alt="Visit my portfolio: ishaansharma.xyz"></picture></a></p>
+
 <img src="assets/divider-1.svg" width="100%" alt="">
 
 <!-- RECORD:START -->

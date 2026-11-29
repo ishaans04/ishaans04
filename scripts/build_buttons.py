@@ -44,12 +44,37 @@ def button(theme, index, label, glyph, w, h=72):
             f'text-anchor="middle" letter-spacing="1">{escape(label)}</text></g></svg>')
 
 
+def solid_button(theme, label, sub, w=720, h=96):
+    """A filled keycap that stands out from the outlined ones: used for the portfolio link."""
+    bg, fg = PAL[theme]
+    face_w, face_h = w - DEPTH, h - DEPTH
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" '
+            f'aria-label="{escape(label.title())}, {escape(sub)}"><title>{escape(label.title())}, {escape(sub)}</title>'
+            f'<polygon points="{face_w},1.5 {w},{DEPTH} {w},{h} {DEPTH},{h} 1.5,{face_h}" fill="{fg}"/>'
+            f'<rect x="1.5" y="1.5" width="{face_w - 1.5}" height="{face_h - 1.5}" fill="{fg}" stroke="{bg}" stroke-width="3"/>'
+            f'<rect x="9" y="9" width="{face_w - 16.5}" height="{face_h - 16.5}" fill="none" stroke="{bg}" stroke-width="1.5" stroke-dasharray="6 5"/>'
+            f'<g font-family="{MONO}" font-weight="700" fill="{bg}">'
+            f'<text x="22" y="32" font-size="14" letter-spacing="2">WWW</text>'
+            f'<text x="{face_w - 22}" y="{face_h / 2 + 14:.1f}" font-size="40" text-anchor="end">↗</text>'
+            f'<text x="{face_w / 2:.1f}" y="{face_h / 2 + 4:.1f}" font-size="34" text-anchor="middle" letter-spacing="2">{escape(label)}</text>'
+            f'<text x="{face_w / 2:.1f}" y="{face_h / 2 + 28:.1f}" font-size="16" text-anchor="middle" letter-spacing="1" '
+            f'opacity=".85">{escape(sub)}</text></g></svg>')
+
+
+SOLID = {
+    'portfolio': ('VISIT MY PORTFOLIO', 'ishaansharma.xyz'),
+}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, (index, label, glyph, w) in BUTTONS.items():
         for theme in PAL:
             (OUT / f'{name}-{theme}.svg').write_text(button(theme, index, label, glyph, w), encoding='utf-8')
-    print('built', len(BUTTONS) * 2, 'buttons')
+    for name, (label, sub) in SOLID.items():
+        for theme in PAL:
+            (OUT / f'{name}-{theme}.svg').write_text(solid_button(theme, label, sub), encoding='utf-8')
+    print('built', (len(BUTTONS) + len(SOLID)) * 2, 'buttons')
 
 
 if __name__ == '__main__':
